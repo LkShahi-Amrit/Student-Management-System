@@ -21,8 +21,17 @@ def get_all_logs():
                 Action,
                 RecordName,
                 Details,
-                strftime('%Y-%m-%d %H:%M', LogDate, 'localtime')
+
+                -- Convert UTC time to Japan Standard Time (JST)
+                strftime(
+                    '%Y-%m-%d %H:%M',
+                    LogDate,
+                    '+9 hours'
+                )
+
             FROM Activity_Log
+
+            -- Display the newest activity first
             ORDER BY LogID DESC
         """)
 
