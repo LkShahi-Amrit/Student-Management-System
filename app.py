@@ -3,6 +3,14 @@
 # 1. IMPORT REQUIRED LIBRARIES AND FUNCTIONS
 # ==========================================
 
+
+
+# Import the database initialization function
+from database.initialize import initialize_database
+
+
+
+
 # Import Streamlit to build the web application
 import streamlit as st
 
@@ -46,6 +54,23 @@ st.set_page_config(
     page_icon="🎓",
     layout="wide"
 )
+
+
+
+
+# Initialize the database only once during the application session
+@st.cache_resource
+def setup_database():
+
+    # Create database tables and insert sample data if needed
+    initialize_database()
+
+
+# Run database initialization before loading application data
+setup_database()
+
+
+
 
 # Get the project root directory
 BASE_DIR = Path(__file__).resolve().parent
