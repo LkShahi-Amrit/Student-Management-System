@@ -1,0 +1,607 @@
+
+/* =========================================================
+   1. MAIN THEME COLORS
+   ========================================================= */
+
+:root {
+    --navy: #172f49;
+    --blue: #1768bd;
+    --blue-hover: #12549a;
+    --background: #f6f8fc;
+    --text: #172b46;
+    --muted: #64748b;
+    --white: #ffffff;
+
+    --green: #198754;
+    --green-hover: #146c43;
+
+    --red: #dc3545;
+    --red-hover: #bb2d3b;
+
+    --border: #e2e8f0;
+}
+
+
+/* =========================================================
+   2. MAIN PAGE STYLING
+   ========================================================= */
+
+/* Set the main page background and text color */
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* Set the default font */
+html, body, [class*="css"] {
+    font-family: Arial, sans-serif;
+}
+
+/* Add comfortable space at the bottom of the page */
+.block-container {
+    padding-top: 0 !important;
+    padding-bottom: 4rem;
+    max-width: 100%;
+}
+
+
+/* =========================================================
+   3. NAVBAR STYLING
+   ========================================================= */
+
+
+/* =========================================
+   NAVBAR CONTAINER
+========================================= */
+
+/* Style the custom navbar container */
+.st-key-navbar {
+    background-color: var(--navy);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+/* Navbar text */
+.st-key-navbar p,
+.st-key-navbar h1,
+.st-key-navbar h2,
+.st-key-navbar h3 {
+    color: var(--white);
+}
+
+/* Navbar application title */
+.navbar-title {
+    color: #ffffff !important;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 5px 0;
+}
+
+
+/* =========================================
+   NAVBAR BUTTONS
+========================================= */
+
+/* Default styling for all navbar buttons */
+.st-key-navbar button {
+    background-color: transparent !important;
+    color: var(--white) !important;
+    border: 1px solid transparent !important;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   ACTIVE NAVBAR BUTTON
+========================================= */
+
+/* Highlight the currently selected page */
+.st-key-navbar button[kind="primary"] {
+    background-color: var(--blue) !important;
+    color: var(--white) !important;
+}
+
+/* Active button hover */
+.st-key-navbar button[kind="primary"]:hover {
+    background-color: var(--blue-hover) !important;
+    color: var(--white) !important;
+}
+
+
+/* =========================================
+   INACTIVE NAVBAR BUTTON
+========================================= */
+
+/* Inactive button hover */
+.st-key-navbar button[kind="secondary"]:hover {
+    background-color: #294663 !important;
+    color: var(--white) !important;
+}
+
+
+
+/* =========================================================
+   4. DASHBOARD HEADING
+   ========================================================= */
+/* Dashboard title */
+div.dashboard-heading {
+    color: #172f49 !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    border-left: 5px solid #1768bd !important;
+    padding-left: 14px !important;
+    margin-bottom: 5px !important;
+}
+/* Dashboard subtitle */
+.dashboard-subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   5. DASHBOARD PANELS
+   ========================================================= */
+
+/* General white panel styling */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding: 10px;
+}
+/* Panel headings */
+.panel-title {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   6. SUMMARY CARDS
+   ========================================================= */
+
+
+/* =========================================================
+   6. SUMMARY CARDS
+   ========================================================= */
+
+/* Common summary card styling */
+.summary-card {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid;
+    min-height: 90px;
+
+    /* Add space below the summary cards */
+    margin-bottom: 24px;
+}
+/* Students card */
+.students-card {
+    background-color: #edf5ff;
+    border-color: #c4ddff;
+}
+
+/* Courses card */
+.courses-card {
+    background-color: #eafaf2;
+    border-color: #b7ebd1;
+}
+
+/* Teachers card */
+.teachers-card {
+    background-color: #fff5e9;
+    border-color: #ffdfbd;
+}
+
+/* Enrollments card */
+.enrollments-card {
+    background-color: #f4efff;
+    border-color: #dac9ff;
+}
+
+/* Summary card labels */
+.summary-label,
+.card-title {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Summary card numbers */
+.summary-number,
+.card-number {
+    color: var(--navy);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+
+
+
+
+/* =========================================================
+   7. DATABASE TABLE STYLING
+   ========================================================= */
+
+/* General HTML table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+    font-size: 14px;
+}
+
+/* Table header */
+table thead th {
+    background-color: #edf3f8;
+    color: var(--navy);
+    font-weight: 700;
+    text-align: left;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+}
+
+/* Table body cells */
+table tbody td {
+    color: var(--text);
+    padding: 11px 14px;
+    border: 1px solid var(--border);
+}
+
+/* Table row hover */
+table tbody tr:hover {
+    background-color: #f6f9fc;
+}
+
+/* Dataframe styling */
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+
+/* =========================================================
+   8. TABLE ACTION BUTTONS
+   ========================================================= */
+
+/* Common table action button styling */
+[class*="st-key-update_student_"] button,
+[class*="st-key-update_teacher_"] button,
+[class*="st-key-update_course_"] button,
+[class*="st-key-update_enrollment_"] button {
+    background-color: #e4f0ff !important;
+    color: var(--blue) !important;
+    border: 1px solid #c4ddff !important;
+}
+
+/* Update button hover */
+[class*="st-key-update_student_"] button:hover,
+[class*="st-key-update_teacher_"] button:hover,
+[class*="st-key-update_course_"] button:hover,
+[class*="st-key-update_enrollment_"] button:hover {
+    background-color: #cfe3ff !important;
+    color: var(--blue-hover) !important;
+}
+
+/* Delete table buttons */
+[class*="st-key-delete_student_"] button,
+[class*="st-key-delete_teacher_"] button,
+[class*="st-key-delete_course_"] button,
+[class*="st-key-delete_enrollment_"] button {
+    background-color: #fff0f0 !important;
+    color: var(--red) !important;
+    border: 1px solid #f5c2c7 !important;
+}
+
+/* Delete button hover */
+[class*="st-key-delete_student_"] button:hover,
+[class*="st-key-delete_teacher_"] button:hover,
+[class*="st-key-delete_course_"] button:hover,
+[class*="st-key-delete_enrollment_"] button:hover {
+    background-color: #f8d7da !important;
+    color: var(--red-hover) !important;
+}
+
+
+/* =========================================================
+   9. POPUP SAVE BUTTONS
+   ========================================================= */
+
+/* Student Save buttons */
+.st-key-add_student_save button,
+.st-key-update_student_save button {
+    background-color: var(--green) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--green) !important;
+}
+
+/* Teacher Save buttons */
+.st-key-add_teacher_save button,
+.st-key-update_teacher_save button {
+    background-color: var(--green) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--green) !important;
+}
+
+/* Course Save buttons */
+.st-key-add_course_save button,
+.st-key-update_course_save button {
+    background-color: var(--green) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--green) !important;
+}
+
+/* Enrollment Save buttons */
+.st-key-add_enrollment_save button,
+.st-key-update_enrollment_save button {
+    background-color: var(--green) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--green) !important;
+}
+
+/* Save button hover */
+.st-key-add_student_save button:hover,
+.st-key-update_student_save button:hover,
+.st-key-add_teacher_save button:hover,
+.st-key-update_teacher_save button:hover,
+.st-key-add_course_save button:hover,
+.st-key-update_course_save button:hover,
+.st-key-add_enrollment_save button:hover,
+.st-key-update_enrollment_save button:hover {
+    background-color: var(--green-hover) !important;
+    border-color: var(--green-hover) !important;
+    color: var(--white) !important;
+}
+
+
+/* =========================================================
+   10. POPUP DELETE AND CANCEL BUTTONS
+   ========================================================= */
+
+/* Delete confirmation buttons - Red */
+.st-key-delete_student_confirm button,
+.st-key-delete_teacher_confirm button,
+.st-key-delete_course_confirm button,
+.st-key-delete_enrollment_confirm button {
+    background-color: var(--red) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--red) !important;
+}
+
+/* Delete confirmation buttons - Hover */
+.st-key-delete_student_confirm button:hover,
+.st-key-delete_teacher_confirm button:hover,
+.st-key-delete_course_confirm button:hover,
+.st-key-delete_enrollment_confirm button:hover {
+    background-color: var(--red-hover) !important;
+    border-color: var(--red-hover) !important;
+    color: var(--white) !important;
+}
+
+/* Cancel buttons - Neutral Grey */
+.st-key-delete_student_cancel button,
+.st-key-add_student_cancel button,
+.st-key-update_student_cancel button,
+.st-key-delete_teacher_cancel button,
+.st-key-add_teacher_cancel button,
+.st-key-update_teacher_cancel button,
+.st-key-delete_course_cancel button,
+.st-key-add_course_cancel button,
+.st-key-update_course_cancel button,
+.st-key-delete_enrollment_cancel button,
+.st-key-add_enrollment_cancel button,
+.st-key-update_enrollment_cancel button {
+    background-color: #f1f5f9 !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+}
+
+/* Cancel buttons - Hover */
+.st-key-delete_student_cancel button:hover,
+.st-key-add_student_cancel button:hover,
+.st-key-update_student_cancel button:hover,
+.st-key-delete_teacher_cancel button:hover,
+.st-key-add_teacher_cancel button:hover,
+.st-key-update_teacher_cancel button:hover,
+.st-key-delete_course_cancel button:hover,
+.st-key-add_course_cancel button:hover,
+.st-key-update_course_cancel button:hover,
+.st-key-delete_enrollment_cancel button:hover,
+.st-key-add_enrollment_cancel button:hover,
+.st-key-update_enrollment_cancel button:hover {
+    background-color: #e2e8f0 !important;
+    border-color: #cbd5e1 !important;
+    color: var(--text) !important;
+}
+
+
+/* =========================================================
+   11. QUICK ACTIONS
+   ========================================================= */
+
+/* Quick Actions button styling */
+.quick-action-button {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px;
+}
+
+/* Quick Actions hover */
+.quick-action-button:hover {
+    background-color: #edf5ff;
+    border-color: #c4ddff;
+}
+
+/* Quick Actions title */
+.quick-action-title {
+    color: var(--navy);
+    font-weight: 600;
+}
+
+/* Quick Actions description */
+.quick-action-description {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   12. LOG RECORDS PAGE
+   ========================================================= */
+
+/* Log Records page title */
+.log-title {
+    color: var(--navy);
+    font-size: 28px;
+    font-weight: 700;
+    border-left: 5px solid var(--blue);
+    padding-left: 14px;
+    margin-bottom: 5px;
+}
+
+/* Log Records subtitle */
+.log-subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Activity History panel heading */
+.log-panel-title {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Log Records table header */
+.log-table thead th {
+    background-color: #edf3f8;
+    color: var(--navy);
+    font-weight: 700;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+}
+
+/* Log Records table cells */
+.log-table tbody td {
+    background-color: var(--white);
+    color: var(--text);
+    padding: 11px 14px;
+    border: 1px solid var(--border);
+}
+
+/* Log Records table row hover */
+.log-table tbody tr:hover td {
+    background-color: #f6f9fc;
+}
+
+
+/* =========================================================
+   13. INPUTS AND DROPDOWNS
+   ========================================================= */
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input {
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+/* Input focus */
+.stTextInput input:focus,
+.stNumberInput input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 1px var(--blue);
+}
+
+/* Select boxes */
+.stSelectbox [data-baseweb="select"] {
+    border-radius: 5px;
+}
+
+
+/* =========================================================
+   14. GENERAL BUTTON STYLING
+   ========================================================= */
+
+/* Default button shape */
+.stButton button {
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+/* Primary blue buttons */
+.stButton button[kind="primary"] {
+    background-color: var(--blue);
+    color: var(--white);
+    border: 1px solid var(--blue);
+}
+
+/* Primary button hover */
+.stButton button[kind="primary"]:hover {
+    background-color: var(--blue-hover);
+    border-color: var(--blue-hover);
+}
+
+
+/* =========================================================
+   15. RESPONSIVE LAYOUT
+   ========================================================= */
+
+/* Adjust page padding on smaller screens */
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .dashboard-title,
+    .log-title {
+        font-size: 23px;
+    }
+
+    .summary-card {
+        min-height: 90px;
+    }
+}
+
+
+/* Hide Streamlit's built-in sidebar */
+section[data-testid="stSidebar"] {
+    display: none;
+}
+
+/* Hide the sidebar expand/collapse control */
+button[data-testid="stSidebarCollapsedControl"] {
+    display: none;
+}
+
+
+/* Hide Streamlit's top toolbar (Deploy and menu) */
+div[data-testid="stToolbar"] {
+    display: none !important;
+}
+
+/* Hide Streamlit's decoration bar */
+div[data-testid="stDecoration"] {
+    display: none !important;
+}
+
+
+
+
+/* Hide Streamlit's top header */
+header[data-testid="stHeader"] {
+    display: none !important;
+}
